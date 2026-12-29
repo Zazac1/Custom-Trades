@@ -1,0 +1,23 @@
+plugins { id 'net.fabricmc.fabric-loom' version '1.19.7' }
+
+version = '0.3.0-beta.1+26.4'
+group = 'fr.zazac1'
+
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    maven { url = 'https://maven.terraformersmc.com/releases/' }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:26.4'
+    implementation 'net.fabricmc:fabric-loader:0.20.1'
+    implementation 'net.fabricmc.fabric-api:fabric-api:0.169.4+26.4'
+    compileOnly 'com.terraformersmc:modmenu:22.0.0-rc.1'
+}
+
+java { toolchain.languageVersion = JavaLanguageVersion.of(25) }
+loom { mods { customtrades { sourceSet sourceSets.main } } }
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+jar { from('LICENSE') }

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "customtrades",
+  "version": "0.3.0-beta.1+26.4",
+  "name": "Custom Trades",
+  "authors": [
+    "Zazac1"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "fr.zazac1.customtrades.Trades"
+    ],
+    "client": [
+      "fr.zazac1.customtrades.client.TradesClient"
+    ],
+    "modmenu": [
+      "fr.zazac1.customtrades.client.Menu"
+    ]
+  },
+  "mixins": [
+    "customtrades.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4",
+    "java": ">=25",
+    "fabric-api": ">=0.169.4+26.4"
+  },
+  "description": "Give villagers their own workstations, outfits and trades. Edit five career levels with a live 3D preview, in English or French.",
+  "icon": "assets/customtrades/icon.png",
+  "contact": {
+    "issues": "https://github.com/Zazac1/Custom-Trades/issues",
+    "sources": "https://github.com/Zazac1/Custom-Trades",
+    "homepage": "https://modrinth.com/mod/custom-trades-mod"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

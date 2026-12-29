@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "fr.zazac1.customtrades.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ItemMixin",
+    "ItemPropertiesMixin",
+    "Sites",
+    "Jobs",
+    "ServerName",
+    "NewOffers",
+    "VanillaOffer"
+  ],
+  "client": [
+    "client.SkinLayer",
+    "client.Entry",
+    "client.Decor",
+    "client.Names"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

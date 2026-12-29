@@ -1,0 +1,10 @@
+{
+  "entity.customtrades.villager.lapidary": "Lapidaire",
+  "entity.customtrades.villager.weaver": "Tisserand",
+  "entity.customtrades.villager.gardener": "Jardinier",
+  "entity.customtrades.villager.potter": "Potier",
+  "entity.customtrades.villager.jeweler": "Joaillier",
+  "entity.customtrades.villager.navigator": "Navigateur",
+  "entity.customtrades.villager.beekeeper": "Apiculteur",
+  "entity.customtrades.villager.sculptor": "Sculpteur"
+}
